@@ -1,52 +1,57 @@
+# Quick Start
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+```bash
+# 1. Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
+# 2. Go into the project folder
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# 3. Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 4. Start the dev server (hot reload + instant preview)
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+# Edit files directly on GitHub
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+1. Open the repository on GitHub.
+2. Navigate to the file you want to change.
+3. Click the pencil icon (Edit) in the top-right of the file view.
+4. Make your edits, write a commit message, and commit the change.
 
-**Use GitHub Codespaces**
+# Edit with GitHub Codespaces
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1. Go to your repository’s main page.
+2. Click the green **Code** button, then choose the **Codespaces** tab.
+3. Click **New codespace** to launch an online dev environment.
+4. Edit files inside the Codespace, then commit and push your changes when ready.
 
-## What technologies are used for this project?
+# Tech Stack
 
-This project is built with:
+This project uses:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+* Vite
+* TypeScript
+* React
+* shadcn-ui
+* Tailwind CSS
 
-## How can I deploy this project?
+# Deploying
 
-Simply open [Lovable](https://lovable.dev/projects/6d3d463a-d2d1-4bfb-8600-6e606ddc0b09) and click on Share -> Publish.
+1. Open the project in Lovable: `https://lovable.dev/projects/6d3d463a-d2d1-4bfb-8600-6e606ddc0b09`
+2. Click **Share → Publish** to deploy.
 
-## Can I connect a custom domain to my Lovable project?
+# Custom Domain (Lovable)
 
-Yes, you can!
+1. Go to **Project → Settings → Domains** in Lovable.
+2. Click **Connect Domain** and follow the prompts.
+3. For step-by-step details, see Lovable’s docs: *Setting up a custom domain*.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+If you want, I can:
+
+* Turn this into a one-file `README.md` you can paste into your repo, or
+* Add examples for environment variables, build commands, or common troubleshooting tips. Which would you prefer?
